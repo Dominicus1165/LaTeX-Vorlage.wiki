@@ -25,3 +25,18 @@ Etwas Text.
 
 Mit einem `*` kann man Dinge im Inhaltsverzeichnis ausblenden.\
 Das ist für das _Abstract_ relevant, welches mit `\chapter*{Abstract}` eingeleitet wird.
+
+# Text formatieren
+❗Bestimmte Sonderzeichen müssen escaped oder ersetzt werden❗\
+Das geschieht mit einem `\` vor dem Zeichen.\
+
+Beispiel:
+* `%` wird zu `\%`\
+* `_` wird zu `\_`\
+* `\` wird zu `\textbackslash`
+
+`\textbf{Fett}`\
+`\emph{Kursiv}` macht das gleiche wie `\textit{}`\
+`\texttt{Monospace}`\
+`\enquote{Anführungszeichen}` Es können aber auch ganz normal "" verwendet werden.\
+
