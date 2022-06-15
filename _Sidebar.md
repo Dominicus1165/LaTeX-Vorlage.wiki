@@ -1,1 +1,1 @@
-[Editor](Editooor)
+[Editor](Editor)
