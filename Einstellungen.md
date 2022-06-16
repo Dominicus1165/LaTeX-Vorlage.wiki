@@ -16,5 +16,6 @@ Wenn euch die Darstellung nicht gefällt, einfach auskommentieren/löschen.
 ## Umgebungen
 Viele Umgebungen haben eigene Einstellungen.
 ```tex
-\begin{enumerate}[einstellungen=wert]
+\begin{Umgebung}[einstellungen=wert]
+\end{Umgebung}
 ```
