@@ -1,10 +1,12 @@
 Ihr könnt eure Arbeit gerne offline hosten, aber Ausfallsicherheit ist wichtig.\
 Außerdem könnt ihr jederzeit sehen, was ihr am Tag geschafft habt.
 
+❗Wenn offline gewünscht ist, dann `Code`➡️`Download Zip` und entpacken.❗
+
 Folgende Programme werden <u>benötigt</u> oder empfohlen
 * <u>Git</u>
 * GitHub Desktop oder ein anderes Tool wie Smartgit
-GitHub Desktop ist jedoch nicht zwingend erfolderlich. VSCode bringt theoretisch alle Dinge mit.
+GitHub Desktop ist jedoch nicht zwingend erforderlich. VSCode bringt theoretisch alle Dinge mit.
 
 ### Download:
 Powershell öffnen
@@ -18,14 +20,14 @@ Alternativ [Git (Download)](https://git-scm.com/downloads) und [GitHub Desktop (
 1. Auf GitHub registrieren und in GitHub Desktop einloggen
 2. [Projekt erstellen](https://github.com/Dominicus1165/LaTeX-Vorlage/generate)
     1. `Namen` festlegen
-    2. `Private` erstellen
+    2. `Private` erstellen\
 3. `GitHub Desktop` öffnen
     1. Clone Repository from the Internet
     2. Dein soeben erstelltes auswählen
     3. Einen Dateipfad aussuchen
 
 # Arbeit auf GitHub abspeichern
-❗Lokal müsst ihr niemals auf speichern drücken. Es wird jedes Zeichen sofort bei Tippen abgespeichert.
+❗Lokal müsst ihr niemals auf Speichern drücken. Es wird jedes Zeichen sofort bei Tippen abgespeichert.
 1. `GitHub Desktop` öffnen
     - wenn ihr auf mehreren Geräten arbeitet, oben auf `Fetch origin`
 2. Unten Links könnt ihr Text eingeben
