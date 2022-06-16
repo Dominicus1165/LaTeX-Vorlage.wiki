@@ -20,3 +20,17 @@ Selbstständig auskommentieren
 * `\listoftables` Tabellenverzeichnis
 * `\listoflistings` Quelltextverzeichnis
 * `\printnoidxglossaries` Abkürzungsverzeichnis
+
+Wenn das Inhaltsverzeichnis auf der linken Seite beginnen soll, weil es mehrseitig ist und alles sichtbar sein soll.
+```tex
+% Statt
+
+\tableofcontents
+
+% setze
+
+\KOMAoptions{open=left}
+\tableofcontents				% Inhaltsverzeichnis
+\KOMAoptions{open=right}
+
+```
