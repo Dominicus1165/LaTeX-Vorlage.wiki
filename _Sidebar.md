@@ -2,7 +2,7 @@
 Weitere Seiten:
 ### [Installation](Installation)
 ### [Editor](Editor)
-### [Versionierung](Versionierung)
+### [Einrichtung und Versionierung mittels GitHub](Einrichtung-und-Versionierung-mittels-GitHub)
 ### [Dateistruktur](Dateistruktur)
-### [Einstellungen](Einrichtung-und-Versionierung-mittels-GitHub)
+### [Einstellungen](Einstellungen)
 ### [Best Practices](Best-Practices)
