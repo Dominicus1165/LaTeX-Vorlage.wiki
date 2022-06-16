@@ -1,4 +1,5 @@
-# [Startseite](Home)
+# [Hauptseite](Home)
+Weitere Seiten:
 ### [Installation](Installation)
 ### [Editor](Editor)
 ### [Versionierung](Versionierung)
