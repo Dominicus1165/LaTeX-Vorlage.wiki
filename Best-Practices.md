@@ -1,5 +1,5 @@
 1. Jeder Satz in eine einzelne Zeile. Das hilft, wenn über Git gemanaged wird.
-2. Kommentare verwenden. Better Comments hat verschiedene Farben für Kommentare an Bord.\
+2. Kommentare verwenden. `Better Comments` hat verschiedene Farben für Kommentare an Bord.\
 Hiermit kannst du dir aufschreiben, was noch fehlt oder wo etwas wichtig ist.
 ```
 # ! Sehr wichtig
