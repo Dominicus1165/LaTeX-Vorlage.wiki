@@ -11,7 +11,7 @@ Das Inhaltsverzeichnis rechts beinhaltet weitere wichtige Artikel. Dazu zählen
 * Installation VSCode
 * Installation Quellenverwaltung
 * Einstellungen
-* Best practices
+* Best Practices
 
 # Gliederung
 ```tex
