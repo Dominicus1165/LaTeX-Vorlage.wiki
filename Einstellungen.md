@@ -20,3 +20,9 @@ Viele Umgebungen haben eigene Einstellungen.
     Inhalt
 \end{Umgebung}
 ```
+
+## Einheiten
+Die wichtigsten Einheiten für Abstände sind:
+* `cm`: Zentimeter
+* `em`: Breite eines großen "M" in der aktuellen Schriftart
+* `mm`: Millimeter
