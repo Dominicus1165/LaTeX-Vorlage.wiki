@@ -12,3 +12,8 @@ Gute / <u>Zwingend benötigte</u> Addons sind:
 Über `Strg + ,` könnt ihr Einstellungen öffnen.\
 Über `Strg + Shift + P` könnt ihr Befehle eingeben.\
 Die wichtigsten Einstellungen habe ich bereits getätigt. Diese sind im Ordner `.vscode` zu finden.
+
+# Befehle
+VSCode in Kombination mit LaTeX Workshop und LTeX kennt sehr viele Befehle.\
+Beginne einen Befehl einfach mit `\` oder nutze `Strg+Leertaste` und zeige diese an.
+
