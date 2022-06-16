@@ -6,7 +6,8 @@ Außerdem könnt ihr jederzeit sehen, was ihr am Tag geschafft habt.
 
 Folgende Programme werden <u>benötigt</u> oder empfohlen
 * <u>Git</u>
-* GitHub Desktop oder ein anderes Tool wie Smartgit\
+* GitHub Desktop oder ein anderes Tool wie Smartgit
+
 GitHub Desktop ist jedoch nicht zwingend erforderlich. VSCode bringt theoretisch alle Dinge mit.
 
 ### Download:
