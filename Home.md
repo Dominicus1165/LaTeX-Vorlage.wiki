@@ -187,6 +187,8 @@ Wir verwenden _Minted_ für Quelltext in Farbe und schön.\
 Die Einstellungen `[xleft...]` am besten nicht ändern.\
 Die Programmiersprache kann beliebig angepasst werden. Die meisten werden erkannt.
 
+Quellcode am besten im vorgesehenen Ordner abspeichern.
+
 ```tex
 \begin{listing}[H]
     \inputminted[xleftmargin=\parindent,linenos,breaklines]{programmiersprache}{code/datei.dateiendung}
@@ -194,3 +196,7 @@ Die Programmiersprache kann beliebig angepasst werden. Die meisten werden erkann
     \label{lst:pythondatei.dateiendung}
 \end{listing}
 ```
+
+# Tabellen
+Tabellen am besten hiermit erstellen und den Code dann bei euch einfügen.\
+[LaTeX Table Generator](https://www.tablesgenerator.com/latex_tables)
