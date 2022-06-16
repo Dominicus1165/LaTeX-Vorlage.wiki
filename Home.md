@@ -62,7 +62,7 @@ Zeile
 Nächste Zeile neuer Absatz:
 ```tex
 Zeile
-               % Zeile freilassen
+                 % Zeile freilassen
 Neue Zeile
 
 % oder
@@ -73,13 +73,13 @@ Zeile
 Neue Seite:
 ```tex
 Text
-\newpage     % neue Seite
+\newpage         % neue Seite
 Text
 
 % oder
 
 Text
-\newpage     % neue Seite auf rechter gedruckter Seite
+\cleardoublepage % neue Seite auf rechter gedruckter Seite
 Text
 ```
 
