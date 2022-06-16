@@ -6,6 +6,7 @@ Das Textsatzsystem TeX, auf der LaTeX aufbaut, hat aber als Aussprache Tech (wie
 
 ❗Wichtiges ist markiert❗
 
+
 # Gliederung
 
 `\chapter{Kaptiteltitel}`\
@@ -40,6 +41,7 @@ Beispiel:
 `\texttt{Monospace}`\
 `\enquote{Anführungszeichen}` Es können aber auch ganz normal "" verwendet werden.\
 
+
 # Aufzählungen
 
 1. Aufzählen mit Strichen
@@ -64,4 +66,79 @@ Beispiel:
 Für `description` relevant:
 ```tex
 [labelwidth = 2.5cm, leftmargin = \leftMargin] % Ausprobieren
+```
+
+
+# Zitieren
+```tex
+\cite{Quelle}      % ergibt [1] 
+\cite[123]{Quelle} % ergibt [1, S. 123]
+```
+
+
+# Abkürzungen
+### `glossary.tex`
+```tex
+\newacronym{VSCode}{VSCode}{Visual Studio Code}
+\newacronym[shortplural=ABKen, longplural=Abkürzungen]{ABK}{ABK}{Abkürzung}
+```
+### Im Text
+```tex
+\acrshort{}     % ergibt ABK
+\acrshortpl{}   % ergibt ABKen
+\acrlong{}      % ergibt Abkürzung
+\acrlongpl{}    % ergibt Abkürzungen
+\acrfull{}      % ergibt Abkürzung (ABK)
+\acrfullpl{}    % ergibt Abkürzungen (ABKen)
+```
+
+# Bilder
+### Einzelnes Bild
+```tex
+\begin{figure}
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/Bild.png}
+    \caption[Untertitel für beide Bilder}
+    \label{img:Referenz_im_Text}
+\end{figure}
+```
+### Mehrere Bilder
+Variante 1
+```tex
+\begin{figure}[H]
+	\centering
+
+	\subfigure{\includegraphics[width=0.4\textwidth]{images/Bild-1.jpg}}
+
+	\hfill
+
+	\subfigure{\includegraphics[width=0.4\textwidth]{images/Bild-2.jpg}}
+    
+    \caption{Untertitel für beide Bilder}
+    \label{img:Referenz_im_Text}
+\end{figure}
+```
+Variante 2
+```tex
+\begin{figure}[H]
+	\centering
+
+    \begin{subfigure}
+        \includegraphics[width=0.4\textwidth]{images/Bild-1.jpg}
+        \caption{XXX}
+        \label{img:Referenz_Bild_1}
+    \end{subfigure}
+
+	\hfill
+
+    \begin{subfigure}
+        \includegraphics[width=0.4\textwidth]{images/Bild-2.jpg}
+        \caption{YYY}
+        \label{img:Referenz_Bild_2}
+    \end{subfigure}
+
+    \caption{Untertitel für beide Bilder}
+    \label{img:Referenz_im_Text}
+
+\end{figure}
 ```
