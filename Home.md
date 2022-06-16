@@ -1,8 +1,8 @@
 # Hallo, dies ist mein Wiki für eine Latex-Vorlage.
 
-**Aussprache**: Der Erfinder sagt, dass alle Aussprachen erlaubt sind außer L-A-Tek.\
-Für gewöhnlich wird Latek oder Latech (wie in Ich) verwendet.\
-Das Textsatzsystem TeX, auf der LaTeX aufbaut, hat aber als Aussprache Tech (wie ich ach).
+**[Aussprache](https://tex.stackexchange.com/a/17509/272475)**: Der Erfinder sagt, dass alle Aussprachen erlaubt sind außer L-A-Tek.\
+Für gewöhnlich wird Lateck oder Latech (wie in Ich) gesagt.\
+Das Textsatzsystem TeX, auf der LaTeX aufbaut, wird aber Tech (wie ich ach) ausgesprochen.
 
 ❗Wichtiges ist markiert❗
 
