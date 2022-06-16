@@ -12,7 +12,7 @@ winget install -e -s winget --id Python.Python.3                    # für Quell
 ```
 4. ❗Wenn SVG Dateien verwendet werden, wird Inkscape ([Download](https://inkscape.org/release)) benötigt
 5. ❗Funktioniert Python? `PowerShell öffnen`➡️`python --version` sollte funktionieren.\
-Nein?
+
 # Quellenverwaltung
 JabRef ist ein einfaches Tool, um Quellen zu verwalten.\
 ❗Solltest du **nicht** den Befehl oben verwenden, dann hier.
