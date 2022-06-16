@@ -8,22 +8,22 @@ Das Textsatzsystem TeX, auf der LaTeX aufbaut, hat aber als Aussprache Tech (wie
 
 
 # Gliederung
-
-`\chapter{Kaptiteltitel}`\
-Etwas Text.\
-`\section{Beispiel Unterkapitel}`\
-Etwas Text.\
-`\subsection{Beispiel Unterunterkapitel}`\
-Etwas Text.\
-`\subsubsection{Beispiel Unterunterunterkapitel}`\
-Etwas Text.\
-`\paragraph{Beispiel Unterunterunterunterkapitel} % unnummeriert`\
-Etwas Text.\
-`\subparagraph{Beispiel Unterunterunterunterunterkapitel} % unnummeriert`\
-Etwas Text.\
-`\section*{Unterkapitel nicht in Inhaltsverzeichnis}`\
+```tex
+\chapter{Kaptiteltitel}
 Etwas Text.
-
+\section{Beispiel Unterkapitel}
+Etwas Text.
+\subsection{Beispiel Unterunterkapitel}
+Etwas Text.
+\subsubsection{Beispiel Unterunterunterkapitel}
+Etwas Text.
+\paragraph{Beispiel Unterunterunterunterkapitel}         % unnummeriert
+Etwas Text.
+\subparagraph{Beispiel Unterunterunterunterunterkapitel} % unnummeriert
+Etwas Text.
+\section*{Unterkapitel nicht in Inhaltsverzeichnis}      % nicht im Inhaltsverzeichnis
+Etwas Text.
+```
 Mit einem `*` kann man Dinge im Inhaltsverzeichnis ausblenden.\
 Das ist für das _Abstract_ relevant, welches mit `\chapter*{Abstract}` eingeleitet wird.
 
@@ -71,8 +71,10 @@ Für `description` relevant:
 
 # Zitieren
 ```tex
-\cite{Quelle}      % ergibt [1] 
-\cite[123]{Quelle} % ergibt [1, S. 123]
+\cite{Quelle}            % ergibt [1] 
+\cite[123]{Quelle}       % ergibt [1, S. 123]
+\cite[123-125]{Quelle}   % ergibt [1, S. 123-125]
+\cite[123, 155]{Quelle}  % ergibt [1, S. 123, 155]
 ```
 
 
@@ -93,9 +95,13 @@ Für `description` relevant:
 ```
 
 # Bilder
+Bilder, Tabellen und co. werden im Text referenziert. Das geschieht über ein `\ref{img:Referenz_im_Text}`.
+
+Die Option `[H]` sorgt dafür, dass das Bild exakt an der Stelle im Text ist, wo auch die Umgebung ist.\
+Ansonsten schiebt LaTeX das Bild an die am besten geeignete Stelle.
 ### Einzelnes Bild
 ```tex
-\begin{figure}
+\begin{figure}[H]
     \centering
     \includegraphics[width=0.7\textwidth]{images/Bild.png}
     \caption[Untertitel für beide Bilder}
@@ -103,7 +109,7 @@ Für `description` relevant:
 \end{figure}
 ```
 ### Mehrere Bilder
-Variante 1
+#### Variante 1
 ```tex
 \begin{figure}[H]
 	\centering
@@ -118,7 +124,7 @@ Variante 1
     \label{img:Referenz_im_Text}
 \end{figure}
 ```
-Variante 2
+#### Variante 2
 ```tex
 \begin{figure}[H]
 	\centering
@@ -141,4 +147,17 @@ Variante 2
     \label{img:Referenz_im_Text}
 
 \end{figure}
+```
+
+# Quelltext
+Wir verwenden _Minted_ für Quelltext in Farbe und schön.\
+Die Einstellungen `[xleft...]` am besten nicht ändern.\
+Die Programmiersprache kann beliebig angepasst werden. Die meisten werden erkannt.
+
+```tex
+\begin{listing}[H]
+    \inputminted[xleftmargin=\parindent,linenos,breaklines]{programmiersprache}{code/datei.dateiendung}
+    \caption{Untertitel des Quelltextabschnitts}
+    \label{lst:pythondatei.dateiendung}
+\end{listing}
 ```
