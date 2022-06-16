@@ -20,7 +20,7 @@ Alternativ [Git (Download)](https://git-scm.com/downloads) und [GitHub Desktop (
 1. Auf GitHub registrieren und in GitHub Desktop einloggen
 2. [Projekt erstellen](https://github.com/Dominicus1165/LaTeX-Vorlage/generate)
     1. `Namen` festlegen
-    2. `Private` erstellen\
+    2. `Private` erstellen
 3. `GitHub Desktop` öffnen
     1. Clone Repository from the Internet
     2. Dein soeben erstelltes auswählen
