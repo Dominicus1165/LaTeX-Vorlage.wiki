@@ -4,5 +4,5 @@ Weitere Seiten:
 ### [Editor](Editor)
 ### [Versionierung](Versionierung)
 ### [Dateistruktur](Dateistruktur)
-### [Einstellungen](Einstellungen)
+### [Einstellungen](Einrichtung-und-Versionierung-mittels-GitHub)
 ### [Best Practices](Best-Practices)
