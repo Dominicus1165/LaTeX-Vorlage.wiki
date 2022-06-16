@@ -2,4 +2,4 @@
 ## [Editor](Editor)
 ## [Dateistruktur](Dateistruktur)
 ## [Einstellungen](Einstellungen)
-## [Bestpractices](Best-Practices)
+## [Best Practices](Best-Practices)
