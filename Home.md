@@ -208,3 +208,21 @@ Quellcode am besten im vorgesehenen Ordner abspeichern.
 # Tabellen
 Tabellen am besten hiermit erstellen und den Code dann bei euch einfügen.\
 [LaTeX Table Generator](https://www.tablesgenerator.com/latex_tables)
+
+# Mathematik
+❗Viele Zeichen, etwa `{ }` Klammern oder griechische Buchstaben brauchen Mathematik.
+
+Formeln bastelt ihr am besten [Online (Editor)](https://www.tutorialspoint.com/latex_equation_editor.htm).\
+Es gibt zahllose weitere Editoren dafür. Google: `latex equation editor`
+### Inline Mathematik
+```tex
+Hier steht Text und dann kommt \( Mathematik \) und dann wieder Text.
+```
+
+### Formeln
+```tex
+\begin{equation}
+    \tanh = seehr kompliziert
+    \label{fkt:Referenz_im_Text}
+\end{equation}
+```
