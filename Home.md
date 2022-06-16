@@ -154,13 +154,11 @@ Ansonsten schiebt LaTeX das Bild an die am besten geeignete Stelle.
 #### Variante 1
 ```tex
 \begin{figure}[H]
-	\centering
+    \centering
 
-	\subfigure{\includegraphics[width=0.4\textwidth]{images/Bild-1.jpg}}
-
-	\hfill
-
-	\subfigure{\includegraphics[width=0.4\textwidth]{images/Bild-2.jpg}}
+    \subfloat{\includegraphics[width=0.4\textwidth]{images/Bild-1.jpg}}
+    \hfill
+    \subfloat{\includegraphics[width=0.4\textwidth]{images/Bild-2.jpg}}
     
     \caption{Untertitel für beide Bilder}
     \label{img:Referenz_im_Text}
@@ -169,21 +167,11 @@ Ansonsten schiebt LaTeX das Bild an die am besten geeignete Stelle.
 #### Variante 2
 ```tex
 \begin{figure}[H]
-	\centering
+    \centering
 
-    \begin{subfigure}
-        \includegraphics[width=0.4\textwidth]{images/Bild-1.jpg}
-        \caption{XXX}
-        \label{img:Referenz_Bild_1}
-    \end{subfigure}
-
-	\hfill
-
-    \begin{subfigure}
-        \includegraphics[width=0.4\textwidth]{images/Bild-2.jpg}
-        \caption{YYY}
-        \label{img:Referenz_Bild_2}
-    \end{subfigure}
+    \subfloat[Untertitel Bild A]{\includegraphics[width=0.4\textwidth]{images/Bild-1.jpg}\label{img:Referenz_Bild_A}}
+    \hfill
+    \subfloat[Untertitel Bild B]{\includegraphics[width=0.4\textwidth]{images/Bild-2.jpg}\label{img:Referenz_Bild_B}}
 
     \caption{Untertitel für beide Bilder}
     \label{img:Referenz_im_Text}
