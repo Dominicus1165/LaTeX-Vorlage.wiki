@@ -111,7 +111,7 @@ Für `description` relevant:
 ```
 
 
-# Zitieren
+# Zitate
 ```tex
 \cite{Quelle}            % ergibt [1] 
 \cite[123]{Quelle}       % ergibt [1, S. 123]
