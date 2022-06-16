@@ -35,7 +35,8 @@ Das ist für das _Abstract_ relevant, welches mit `\chapter*{Abstract}` eingelei
 
 # Text formatieren
 ❗Bestimmte Sonderzeichen müssen escaped oder ersetzt werden❗\
-Das geschieht mit einem `\` vor dem Zeichen.\
+❗Auch in `sources.bib`❗\
+Das geschieht mit einem `\` vor dem Zeichen.
 
 Beispiel:
 * `%` wird zu `\%`
