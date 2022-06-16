@@ -11,7 +11,7 @@ winget install -e -s winget --id Microsoft.VisualStudioCode         # VSCode
 winget install -e -s winget --id Python.Python.3                    # für Quelltext
 ```
 4. ❗Wenn SVG Dateien verwendet werden, wird Inkscape ([Download](https://inkscape.org/release)) benötigt
-5. ❗Funktioniert Python? `PowerShell öffnen`➡️`python --version` sollte funktionieren.\
+5. ❗Funktioniert Python? `PowerShell öffnen`➡️`python --version` sollte funktionieren.
 
 # Quellenverwaltung
 JabRef ist ein einfaches Tool, um Quellen zu verwalten.\
