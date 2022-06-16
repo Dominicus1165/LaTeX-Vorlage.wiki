@@ -17,3 +17,4 @@ JabRef ist ein einfaches Tool, um Quellen zu verwalten.\
 # Visual Studio Code
 ❗Solltest du **nicht** den Befehl oben verwenden, dann hier.
 ### [Visual Studio Code Download](https://code.visualstudio.com/Download)
+Die restlichen Schritte sind im Kapitel [Editor](Editor).
