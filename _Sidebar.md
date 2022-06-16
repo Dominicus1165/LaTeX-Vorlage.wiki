@@ -1,8 +1,8 @@
 # [Hauptseite](Home)
-Weitere Seiten:
+**Weitere Seiten:**
 ### [Installation](Installation)
-### [Editor](Editor)
 ### [Einrichtung und Versionierung](Einrichtung-und-Versionierung-mittels-GitHub)
+### [Editor](Editor)
 ### [Dateistruktur](Dateistruktur)
 ### [Einstellungen](Einstellungen)
 ### [Best Practices](Best-Practices)
