@@ -192,6 +192,7 @@ Ansonsten schiebt LaTeX das Bild an die am besten geeignete Stelle.
 ```
 
 # Quelltext
+❗Python muss installiert sein.❗\
 Wir verwenden _Minted_ für Quelltext in Farbe und schön.\
 Die Programmiersprache kann beliebig angepasst werden. Die meisten werden erkannt.
 
