@@ -31,8 +31,8 @@ Das ist für das _Abstract_ relevant, welches mit `\chapter*{Abstract}` eingelei
 Das geschieht mit einem `\` vor dem Zeichen.\
 
 Beispiel:
-* `%` wird zu `\%`\
-* `_` wird zu `\_`\
+* `%` wird zu `\%`
+* `_` wird zu `\_`
 * `\` wird zu `\textbackslash`
 
 `\textbf{Fett}`\
@@ -40,3 +40,28 @@ Beispiel:
 `\texttt{Monospace}`\
 `\enquote{Anführungszeichen}` Es können aber auch ganz normal "" verwendet werden.\
 
+# Aufzählungen
+
+1. Aufzählen mit Strichen
+2. Aufzählen mit Nummerierung
+3. Eigene Beschriftung vorne
+
+```tex
+\begin{itemize}
+    \item Text % ergibt - Text
+\end{itemize}
+
+\begin{enumerate}
+    \item Text % ergibt 1. Text
+\end{enumerate}
+
+\begin{description}
+    \item[Stichwort] Text % ergibt **Stichwort** Text
+\end{description}
+```
+
+### Einstellungen Aufzählung
+Für `description` relevant:
+```tex
+[labelwidth = 2.5cm, leftmargin = \leftMargin] % Ausprobieren
+```
