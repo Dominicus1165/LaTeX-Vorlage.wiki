@@ -47,6 +47,33 @@ Beispiel:
 `\texttt{Monospace}`\
 `\enquote{Anführungszeichen}` Es können aber auch ganz normal "" verwendet werden.\
 
+Neue Zeilen oder Seiten können auf verschiedene Arten begonnen werden.
+```tex
+Zeile\\
+Neue Zeile
+
+oder
+
+Zeile\newline
+Zeile
+```
+
+```tex
+Zeile
+
+Neue Zeile
+
+oder
+
+Zeile\par
+Zeile
+```
+
+```tex
+Text
+\newpage
+Text
+```
 
 # Aufzählungen
 
