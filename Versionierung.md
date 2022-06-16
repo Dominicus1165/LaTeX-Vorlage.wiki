@@ -15,4 +15,21 @@ winget install -e -s winget --id Git.Git
 Alternativ [Git (Download)](https://git-scm.com/downloads) und [GitHub Desktop (Download)](https://central.github.com/deployments/desktop/desktop/latest/win32)
 
 # Einrichten
-## [Projekt erstellen](https://github.com/Dominicus1165/LaTeX-Vorlage/generate)
+1. Auf GitHub registrieren und in GitHub Desktop einloggen
+2. [Projekt erstellen](https://github.com/Dominicus1165/LaTeX-Vorlage/generate)
+    1. `Namen` festlegen
+    2. `Private` erstellen
+3. `GitHub Desktop` öffnen
+    1. Clone Repository from the Internet
+    2. Dein soeben erstelltes auswählen
+    3. Einen Dateipfad aussuchen
+
+# Arbeit auf GitHub abspeichern
+❗Lokal müsst ihr niemals auf speichern drücken. Es wird jedes Zeichen sofort bei Tippen abgespeichert.
+1. `GitHub Desktop` öffnen
+    - wenn ihr auf mehreren Geräten arbeitet, oben auf `Fetch origin`
+2. Unten Links könnt ihr Text eingeben
+3. `Commit to main`
+4. `Push Origin`
+
+❕Gestaltet die Nachricht sinnvoll. Dann habt ihr auch in Zukunft was davon, wenn etwas unklar ist.
