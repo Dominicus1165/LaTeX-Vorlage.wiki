@@ -6,6 +6,12 @@ Das Textsatzsystem TeX, auf der LaTeX aufbaut, hat aber als Aussprache Tech (wie
 
 ❗Wichtiges ist markiert❗
 
+Das Inhaltsverzeichnis rechts beinhaltet weitere wichtige Artikel. Dazu zählen
+* Installation LaTeX
+* Installation VSCode
+* Installation Quellenverwaltung
+* Einstellungen
+* Best practices
 
 # Gliederung
 ```tex
