@@ -8,8 +8,8 @@ Wenn du das nicht möchstest, kannst du dir auch alle Tools selbst installieren.
 winget install -e --id StrawberryPerl.StrawberryPerl -h             # Sprache Perl (für Latex Workshop)
 winget install -e -s winget --id JabRef.JabRef -h                   # Quellenverwaltung
 winget install -e -s winget --id Microsoft.VisualStudioCode -h      # VSCode
-
 ```
+4. ❗Wenn SVG Dateien verwendet werden, wird Inkscape ([Download](https://inkscape.org/release)) benötigt
 # Quellenverwaltung
 JabRef ist ein einfaches Tool, um Quellen zu verwalten.\
 ❗Solltest du **nicht** den Befehl oben verwenden, dann hier.
