@@ -12,3 +12,9 @@ Wenn euch die Darstellung nicht gefällt, einfach auskommentieren/löschen.
 
 ## VSCode
 ❗`Datei`➡️`Automatisch Speichern` unbedingt setzen
+
+## Umgebungen
+Viele Umgebungen haben eigene Einstellungen.
+```tex
+\begin{enumerate}[einstellungen=wert]
+```
