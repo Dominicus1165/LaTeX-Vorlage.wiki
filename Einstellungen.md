@@ -17,5 +17,6 @@ Wenn euch die Darstellung nicht gefällt, einfach auskommentieren/löschen.
 Viele Umgebungen haben eigene Einstellungen.
 ```tex
 \begin{Umgebung}[einstellungen=wert]
+    Inhalt
 \end{Umgebung}
 ```
