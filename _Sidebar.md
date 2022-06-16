@@ -1,5 +1,5 @@
 # [Hauptseite](Home)
-**Weitere Seiten:**
+Weitere Seiten:
 ### [Installation](Installation)
 ### [Einrichtung und Versionierung](Einrichtung-und-Versionierung-mittels-GitHub)
 ### [Editor](Editor)
