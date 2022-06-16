@@ -1,7 +1,7 @@
 Ihr könnt eure Arbeit gerne offline hosten, aber Ausfallsicherheit ist wichtig.\
 Außerdem könnt ihr jederzeit sehen, was ihr am Tag geschafft habt.
 
-❗Wenn offline gewünscht ist, dann `Code`➡️`Download Zip` und entpacken.❗
+❗Wenn offline gewünscht ist, dann [hier downloaden](https://github.com/Dominicus1165/LaTeX-Vorlage/releases) und entpacken.❗
 
 Folgende Programme werden <u>benötigt</u> oder empfohlen
 * <u>Git</u>
