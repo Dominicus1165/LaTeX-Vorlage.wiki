@@ -11,4 +11,5 @@ Hiermit kannst du dir aufschreiben, was noch fehlt oder wo etwas wichtig ist.
 * [Google Scholar](https://scholar.google.com/)
 * [dblp](https://dblp.org/)
 * OPAC+ und die meisten Seiten können Einträge erstellen.
-Beim Export darauf achten, dass `Bibtex` oder `Biblatex` ausgewählt ist.
+
+❗Beim Export darauf achten, dass `Bibtex` oder `Biblatex` ausgewählt ist.
