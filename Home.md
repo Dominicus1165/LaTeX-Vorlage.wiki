@@ -108,6 +108,7 @@ Text
 Für `description` relevant:
 ```tex
 [labelwidth = 2.5cm, leftmargin = \leftMargin] % Ausprobieren
+[labelwidth = 2.5cm, leftmargin = !] % Ausprobieren
 ```
 
 
